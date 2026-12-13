@@ -1,0 +1,13 @@
+# auroragreen-core local ignores (29b080)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.mypy_cache/
+.coverage
+*.log
+.ruff_cache/
